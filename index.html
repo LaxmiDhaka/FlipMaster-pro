@@ -1,3 +1,36 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:36231c58e69763aec5d8fbb0141c4724fa08b60c60fdf56034a6c4cbc6d31e51
-size 1459
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Flip Master</title>
+    <link rel="stylesheet" href="gameStyle.css" />
+  </head>
+  <body>
+    <main class="app">
+      <header class="topbar">
+        <div>
+          <p class="eyebrow">Memory Match</p>
+          <h1>Flip Master</h1>
+        </div>
+        <button id="resetBtn" class="reset-btn">New Game</button>
+      </header>
+
+      <section class="status-bar" aria-live="polite">
+        <div class="status-card">
+          <span class="label">Moves</span>
+          <strong id="moveCount">0</strong>
+        </div>
+        <div class="status-card">
+          <span class="label">Matches</span>
+          <strong id="matchCount">0 / 8</strong>
+        </div>
+      </section>
+
+      <div id="message" class="message">Find all the pairs!</div>
+      <div id="gameBoard" class="game-board" aria-label="Memory game board"></div>
+    </main>
+
+    <script src="gameScript.js"></script>
+  </body>
+</html>
